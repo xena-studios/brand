@@ -30,7 +30,7 @@ Each theme has every badge in two styles: `cozy/` (48px tall, two lines) and `co
 |---|---|---|
 | `modrinth` | Available on Modrinth | The Modrinth page |
 | `github` | Available on GitHub | The download page or releases |
-| `paper`, `purpur`, `folia` | Runs on Paper / Purpur / Folia | Nothing |
+| `paper`, `purpur`, `folia`, `fabric`, `velocity` | Runs on Paper / Purpur / Folia / Fabric / Velocity | Nothing |
 | `docs` | Read the Docs | The docs |
 | `website` | Visit the Website | The product's website |
 | `discord` | Chat on Discord | The Discord invite |

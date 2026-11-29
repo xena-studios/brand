@@ -47,6 +47,8 @@ export const badges: Record<string, Badge> = {
   github: { kicker: "Available on", title: "GitHub", icon: icons.github },
   paper: { kicker: "Runs on", title: "Paper", icon: icons.paper },
   purpur: { kicker: "Runs on", title: "Purpur", icon: icons.purpur },
+  fabric: { kicker: "Runs on", title: "Fabric", icon: icons.fabric },
+  velocity: { kicker: "Runs on", title: "Velocity", icon: icons.velocity },
   // Folia's leaf, from PaperMC's site (github.com/PaperMC/website, src/assets/brand/folia.svg,
   // MIT), which draws it from Material Design Icons' "leaf" (Apache 2.0).
   folia: {

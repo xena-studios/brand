@@ -192,6 +192,42 @@
         ],
         "hex": "#9EEDFD"
       }
+    },
+    "xvanish": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.7333,
+          1
+        ],
+        "hex": "#FFBBFF"
+      }
+    },
+    "xmarket": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6667,
+          0.5333,
+          0
+        ],
+        "hex": "#AA8800"
+      }
+    },
+    "xlimits": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0.6,
+          0.7333
+        ],
+        "hex": "#0099BB"
+      }
     }
   }
 }

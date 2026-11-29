@@ -14,5 +14,8 @@
   "xbans": "#D70E3A",
   "xmoney": "#10AC79",
   "xstats": "#3EC407",
-  "xbackup": "#9EEDFD"
+  "xbackup": "#9EEDFD",
+  "xvanish": "#FFBBFF",
+  "xmarket": "#AA8800",
+  "xlimits": "#0099BB"
 }

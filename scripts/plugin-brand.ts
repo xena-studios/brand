@@ -219,6 +219,63 @@ const glyphs: Record<string, string[]> = {
     "................",
     ".f.f.f.f.f.f.f..",
   ],
+  // A ghost, eyes open, its hem trailing: staff nobody can see.
+  ghost: [
+    "................",
+    "......####......",
+    "....########....",
+    "...##########...",
+    "..############..",
+    "..###..##..###..",
+    "..###..##..###..",
+    "..############..",
+    ".##############.",
+    "################",
+    ".##############.",
+    "..############..",
+    "..###########...",
+    "...####..####...",
+    "....##....###...",
+    "...........##...",
+  ],
+  // A market stall: its scalloped awning over the counter, where players buy and sell.
+  stall: [
+    "................",
+    "..############..",
+    ".##############.",
+    "################",
+    "################",
+    ".##.##.##.##.##.",
+    "..##........##..",
+    "..##........##..",
+    "..##........##..",
+    "################",
+    ".##############.",
+    ".##############.",
+    ".##############.",
+    ".##############.",
+    ".##..........##.",
+    "................",
+  ],
+  // A gauge on its base, its needle short of the end: load kept under its cap.
+  gauge: [
+    "................",
+    "................",
+    ".....######.....",
+    "...##########...",
+    "..###......###..",
+    ".###.......####.",
+    ".##.......###.#.",
+    "##.......###..##",
+    "##......###...##",
+    "##.....###....##",
+    "##....####....##",
+    "##....####....##",
+    "................",
+    "..############..",
+    "..############..",
+    "................",
+  ],
 };
 
 const N = 16;
@@ -376,6 +433,39 @@ export const plugins: Plugin[] = [
     summary: "Incremental backups for Paper and Folia: only what changed is stored, chunk by chunk, with a save pause of milliseconds. Copies to S3, WebDAV, SFTP, FTP, Google Drive, OneDrive and Dropbox, and restores from the command line or on the next start.",
     category: "Server",
     blurb: "Only what changed is stored, chunk by chunk, and copied to S3, SFTP, WebDAV or a cloud drive.",
+  },
+  {
+    // Pale orchid, OKLCH hue 327, pale (L 0.88, chroma 0.12): a ghost's glow, far lighter than
+    // xTeleport's fuchsia and pinker than xLimbo's lilac.
+    id: "xvanish", prefix: "x", name: "Vanish", accent: "#FFBBFF", glyph: "ghost",
+    kicker: "// STAFF VANISH",
+    headline: ["Hidden from players. ", "No trace left behind."],
+    summary: "Vanish for staff: hidden from the world, the tab list, the server list and every Xena plugin, with levels, fake join and quit messages and silent chests. For Paper, Folia, Spigot, Fabric, NeoForge, Forge, Sponge, Minestom and Hytale.",
+    category: "Moderation",
+    blurb: "Hidden from the world, the tab list and the server list, with levels, silent containers and fake join and quit messages.",
+    released: false,
+  },
+  {
+    // Brass, OKLCH hue 91, dark (L 0.64): a market's scales. Darker and browner than Airfields' gold
+    // and xUtilities' amber.
+    id: "xmarket", prefix: "x", name: "Market", accent: "#AA8800", glyph: "stall",
+    kicker: "// SERVER SHOP",
+    headline: ["A server shop, ", "priced from day one."],
+    summary: "A server shop with /sell, /sellgui and /worth, and a price list of 1,812 items where every crafted item costs what its recipe does, so no loop pays. Works with any Vault economy. For Paper, Folia, Spigot, Fabric, NeoForge, Forge and Sponge.",
+    category: "Economy",
+    blurb: "A shop menu, `/sell` and `/worth`, and a price list of every item where nothing can be bought, crafted and sold for a profit.",
+    released: false,
+  },
+  {
+    // Petrol blue, OKLCH hue 221, dark (L 0.63): a gauge's steady blue, far darker than xBackup's
+    // ice and greener than Ion Blue. new-plugin's first pick, #00FF00, sat on xStats' hue.
+    id: "xlimits", prefix: "x", name: "Limits", accent: "#0099BB", glyph: "gauge",
+    kicker: "// FARM LIMITS",
+    headline: ["Cap every farm. ", "Delete nothing."],
+    summary: "Entity, block and redstone limits per chunk that refuse what's new and remove nothing: crammed farms slowed instead of wiped, players told why, staff shown the busiest chunks. For Paper, Folia, Spigot, Fabric, NeoForge and Forge.",
+    category: "Server",
+    blurb: "Caps per chunk that remove nothing, crammed farms slowed instead of wiped, and the busiest chunks shown to staff.",
+    released: false,
   },
 ];
 

@@ -58,7 +58,7 @@ pnpm build    # copy the files in, type-check, build to dist/
 ```
 
 - A guide's links work on both: a link to another guide goes to its page, a link to a file to the copy the site serves (at its path here, such as `/raptor/icon.png`), and anything else to GitHub at the release.
-- [`site.yml`](../.github/workflows/site.yml) deploys it to the `xena-brand` Cloudflare Worker. The Release workflow runs it after each release; run **Actions → Site → Run workflow** to redeploy the latest release with the site as it is on `main`, after a change to the site alone.
+- [`site.yml`](../.github/workflows/site.yml) deploys it to the `xenastudios-brand` Cloudflare Worker (Xena Studios Cloudflare account). The Release workflow runs it after each release; run **Actions → Site → Run workflow** to redeploy the latest release with the site as it is on `main`, after a change to the site alone.
 - The Cloudflare token is in the `production` environment, which only `main` can use. `static/_headers` sets a strict CSP: no scripts and no inline styles.
 
 ## CI

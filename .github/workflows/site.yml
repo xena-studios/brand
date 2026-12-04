@@ -1,6 +1,6 @@
 name: Site
 
-# Builds brand.xenastudios.co from a release and deploys it to the xena-brand
+# Builds brand.xenastudios.co from a release and deploys it to the xenastudios-brand
 # Cloudflare Worker. The Release workflow runs it after each release; run it by hand
 # (Actions → Site → Run workflow) to redeploy the latest release, for example after a
 # change to the site alone.

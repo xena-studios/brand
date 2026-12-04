@@ -2,7 +2,7 @@
 // assets only, the same setup as xenastudios.co. Headers, the CSP among them, are in
 // static/_headers.
 {
-  "name": "xena-brand",
+  "name": "xenastudios-brand",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./dist",

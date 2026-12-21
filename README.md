@@ -1,4 +1,4 @@
-<img src="github/brand-banner.png" alt="XENA STUDIOS // BRAND: Logos, colours and graphics for every Xena brand.">
+<img src="github/brand-banner.png" alt="XENA STUDIOS // BRAND: Brand. Logos, colours and graphics for every Xena brand.">
 
 # Xena Studios brand
 
@@ -72,7 +72,8 @@ bottom, its rim lit in Ion Blue. Nothing else, and no stars.
 Every Xena Studios site ends with one row: the XENA logo, linking to
 [xenastudios.co](https://xenastudios.co), and `© <year> Xena Studios` in mono upper case.
 On a product's own site that row is the only place the studio appears: never over the
-hero or the title.
+hero or the title. On xenastudios.co itself the logo heads the page instead, so the row is
+the copyright and the links.
 
 ### Voice
 
@@ -88,6 +89,7 @@ copy it, so there's one source for each.
 | Product | What it is | Accent | Its brand |
 |---|---|---|---|
 | **Raptr** | Host game servers on your own computer ([raptr.dev](https://raptr.dev)) | Signal Red `#F05653` | [Guide](https://github.com/xena-studios/raptr/blob/main/docs/BRAND.md) · [press kit](https://github.com/xena-studios/raptr/tree/main/assets/brand/press) |
+| **EffectDupe** | A Minecraft server, in the works | Brand pink `#FF55FF` | `docs/brand.md` and `brand/` in its repository (private) |
 
 What ties them to the studio:
 
@@ -97,7 +99,8 @@ What ties them to the studio:
   README banners and social previews.
 - **JetBrains Mono** for what the machine says and for labels.
 
-A new product gets a row here, with a link to its guide.
+The studio's Minecraft client gets a row once its name is final. A new product gets a row
+here, with a link to its guide.
 
 ## Using the marks
 

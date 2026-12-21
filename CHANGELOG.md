@@ -6,6 +6,12 @@ removed is a breaking change: links to it stop working.
 
 ## [Unreleased]
 
+### Changed
+
+- **The studio's tagline** is "Tools for hosting and playing games." (it was "Game servers,
+  and the tools to run them."): redrawn in the link preview (`social/og-card`), the X header,
+  the Discord banner, and the `.github` repository's social preview and README banner.
+
 ### Added
 - **The studio's brand**, after the 2026-12-12 reset: the logos (XENA STUDIOS, XENA, X) in
   four colours, the avatar and favicons, the horizon, the link preview and banners, the

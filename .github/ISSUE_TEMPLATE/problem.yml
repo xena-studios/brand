@@ -1,0 +1,10 @@
+name: Problem with a file
+description: A file is wrong, missing, blurry or the wrong size
+labels: [bug]
+body:
+  - type: input
+    attributes: { label: Which file, placeholder: "logo/xena-blue.png" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What's wrong, description: "Where you used it, and what you saw." }
+    validations: { required: true }

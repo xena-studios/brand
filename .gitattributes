@@ -1,2 +1,3 @@
+# LF everywhere, Windows checkouts too: the check compares generated files byte for byte.
 * text=auto eol=lf
 *.png binary

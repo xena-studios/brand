@@ -1,0 +1,7 @@
+name: A file we need
+description: A size, colour or graphic that isn't here yet
+labels: [idea]
+body:
+  - type: textarea
+    attributes: { label: What's it for, description: "The platform or page, and the size it wants." }
+    validations: { required: true }

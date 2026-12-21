@@ -118,5 +118,6 @@ node scripts/brand.mjs --check   # what CI runs: tokens current, every SVG has i
                                  # platform sizes right, every linked file there
 ```
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org) and are signed
-off (`git commit -s`), as in Raptr.
+How to change things, commit style and the sign-off are in [CONTRIBUTING.md](CONTRIBUTING.md);
+help is in [SUPPORT.md](SUPPORT.md), and security reports go privately, as
+[SECURITY.md](SECURITY.md) explains.

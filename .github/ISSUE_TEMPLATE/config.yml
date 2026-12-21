@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Permission to use the marks
+    url: mailto:contact@xenastudios.co
+    about: For anything LICENSE doesn't already allow, ask by email.
+  - name: Security issues
+    url: https://github.com/xena-studios/brand/blob/main/SECURITY.md
+    about: Please report them privately, not in an issue.

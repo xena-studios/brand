@@ -101,7 +101,7 @@ for (const [file, [w, h, max]] of Object.entries(SIZES)) {
 
 // --- links in the docs --------------------------------------------------------------------
 
-const DOCS = ["README.md", "THIRD_PARTY_NOTICES.md", ...readdirSync(at("docs")).map((f) => `docs/${f}`)];
+const DOCS = ["README.md", "THIRD_PARTY_NOTICES.md", "CONTRIBUTING.md", "SUPPORT.md", "SECURITY.md", "CHANGELOG.md", ...readdirSync(at("docs")).map((f) => `docs/${f}`)];
 for (const doc of DOCS) {
   const text = readFileSync(at(doc), "utf8");
   const targets = [

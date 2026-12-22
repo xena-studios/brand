@@ -6,6 +6,10 @@ removed is a breaking change: links to it stop working.
 
 ## [Unreleased]
 
+### Removed
+
+- **EffectDupe** is off the products table: it's no longer in development.
+
 ### Changed
 
 - **The guide** lists EffectDupe among the products, notes the client, and says how

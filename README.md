@@ -89,7 +89,6 @@ copy it, so there's one source for each.
 | Product | What it is | Accent | Its brand |
 |---|---|---|---|
 | **Raptr** | Host game servers on your own computer ([raptr.dev](https://raptr.dev)) | Signal Red `#F05653` | [Guide](https://github.com/xena-studios/raptr/blob/main/docs/BRAND.md) · [press kit](https://github.com/xena-studios/raptr/tree/main/assets/brand/press) |
-| **EffectDupe** | A Minecraft server, in the works | Brand pink `#FF55FF` | `docs/brand.md` and `brand/` in its repository (private) |
 
 What ties them to the studio:
 

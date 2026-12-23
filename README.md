@@ -23,7 +23,8 @@ The logo is the Ethnocentric type itself, with no symbol. Use the widest version
 <img src="logo/xena-studios.png" width="420" alt="XENA STUDIOS"> &nbsp; <img src="logo/xena-blue.png" width="200" alt="XENA"> &nbsp; <img src="avatar/avatar.png" width="96" alt="The X avatar">
 
 Each comes in four colours, as SVG and PNG: the default (`text`, for dark backgrounds),
-`-blue`, `-white` and `-black`.
+`-blue`, `-white` (`#FFFFFF`) and `-black` (`#0A0B10`). That black and white are only for
+the logos, so they aren't tokens.
 
 - **Clear space:** half the cap height on every side. The files include it.
 - **Minimum width:** XENA STUDIOS 120 px, XENA 64 px, X 16 px.
@@ -117,8 +118,8 @@ The art is committed as finished files: SVGs with their PNGs beside them.
 
 ```sh
 node scripts/brand.mjs           # write tokens/colors.css from tokens/colors.json
-node scripts/brand.mjs --check   # what CI runs: tokens current, every SVG has its PNG,
-                                 # platform sizes right, every linked file there
+node scripts/brand.mjs --check   # what CI runs: tokens current, every file there, whole
+                                 # and the right size, only brand colours, links right
 ```
 
 How to change things, commit style and the sign-off are in [CONTRIBUTING.md](CONTRIBUTING.md);

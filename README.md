@@ -89,17 +89,18 @@ copy it, so there's one source for each.
 | Product | What it is | Accent | Its brand |
 |---|---|---|---|
 | **Raptr** | Host game servers on your own computer ([raptr.dev](https://raptr.dev)) | Signal Red `#F05653` | [Guide](https://github.com/xena-studios/raptr/blob/main/docs/BRAND.md) · [press kit](https://github.com/xena-studios/raptr/tree/main/assets/brand/press) |
+| **Swoop** | A Minecraft launcher and client, not released yet (swoopclient.com) | None: monotone, ink `#14120F` and warm white `#F3EFE7` | [Guide](https://github.com/xena-studios/swoop/blob/main/assets/brand/BRAND.md) · [logo files](https://github.com/xena-studios/swoop/tree/main/assets/brand/press) |
 
 What ties them to the studio:
 
-- **Their own accent.** No product uses Ion Blue, and no two share an accent.
+- **Their own accent, or none.** No product uses Ion Blue, and no two share an accent. Swoop is
+  monotone.
 - **The footer row** on their sites, as above.
 - **The endorsement:** XENA STUDIOS top left on graphics that travel on their own, such as
   README banners and social previews.
 - **JetBrains Mono** for what the machine says and for labels.
 
-The studio's Minecraft client gets a row once its name is final. A new product gets a row
-here, with a link to its guide.
+A new product gets a row here, with a link to its guide.
 
 ## Using the marks
 

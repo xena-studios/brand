@@ -12,6 +12,8 @@ removed is a breaking change: links to it stop working.
 
 ### Changed
 
+- **Swoop**, the studio's Minecraft client, is on the products table: it's monotone, so a
+  product may now have no accent.
 - **The guide** lists EffectDupe among the products, notes the client, and says how
   xenastudios.co's footer differs; the banner's alt text says what the banner says.
 - **The studio's tagline** is "Tools for hosting and playing games." (it was "Game servers,
